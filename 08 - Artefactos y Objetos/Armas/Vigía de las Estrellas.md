@@ -1,0 +1,3 @@
+# ⭐ Vigía de las Estrellas
+
+Solo he encontrado una sinopsis muy breve: una estatua tallada en forma de águila, una reliquia sagrada transmitida por los **Augures Vientonocturno**. La historia menciona a una "mensajera de la noche" que eligió a una chica con un alma brillante como las estrellas, le colocó una corona de plumas de águila y la guió para llevar al antiguo pueblo hacia el sueño de la noche. También menciona a un "sabio" que manipuló a la joven para rebelarse contra los dragones, y cómo finalmente el héroe **Maghan** hundió la daga en el corazón de su antiguo amo, asegurando los cimientos de la tribu Mictlán durante mil años.

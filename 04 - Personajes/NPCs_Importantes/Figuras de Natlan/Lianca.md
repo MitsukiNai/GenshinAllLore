@@ -1,0 +1,3 @@
+# 🪶 Lianca
+
+**Lianca** es una figura legendaria de Natlan de hace más de dos mil años, la **primera líder de la tribu Plumaflora**. Fue adoptada y criada por la "Octava Señora" dragón (Ix Ajkotz'i'j Iq'ismal Waxak), y posteriormente luchó junto a **Xbalanque** contra los dragones, convirtiéndose en uno de los Seis Héroes originales de Natlan, y recibió el Nombre Antiguo "**Vuka**". Tras la victoria, fundó la tribu Plumaflora. Cuando Och-Kan oprimió a los dragones, Lianca se negó a apoyar a la Gran Alianza pero tampoco se enfrentó a él, pues entre ambos existía una deuda más pesada que la vida misma.

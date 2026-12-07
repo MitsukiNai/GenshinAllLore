@@ -1,0 +1,11 @@
+# 🌙 Juramento de la Noche
+
+**Un set que narra la fundación de Nod-Krai por parte del Primer Forjador de Lámparas, quien, con la ayuda de una sacerdotisa de los Niños de la Luna, expulsó la oscuridad de la Cacería Salvaje y estableció un "paraíso" autónomo bajo el juramento de vigilancia eterna ante la Zarina.**
+
+La historia comienza con la llegada de la **larga noche**: la corte del Reino del Norte, sumida en el caos, abandonó las tierras fronterizas más allá de las llanuras nevadas. Una marea de bestias oscuras arrasó la región, destruyendo todo rastro de civilización. El **Primer Forjador de Lámparas** alzó el primer rayo de luz, tomando prestado el poder de la **sacerdotisa de los Niños de la Luna**, y en nombre de la luna desterró la oscuridad a unas ruinas sin luz, enterrándola junto a las almas desgarradas por las pesadillas.
+
+Cuando todo terminó, los supervivientes construyeron un faro en la montaña. Para proteger el sueño puro de su querido amigo, el Forjador se presentó ante la corte de la **Zarina** y obtuvo el decreto imperial que deseaba: la autonomía de Nod-Krai. Sin embargo, desde entonces cargó con el **juramento de la vigilancia y el sacrificio**. Así comenzó la historia del "paraíso" conocido como Nod-Krai.
+
+Las piezas del set expanden esta historia. La **Pluma del Ruiseñor** cuenta que los ruiseñores que llevan brasas en el pico solo vuelan en noches sin luna, y que los Lampareros vigilaban desde una torre en las ruinas de un antiguo castillo. Cuando el **Señor de la Cacería** cabalgó por el cielo nocturno, los guerreros se prepararon para marchar al sur en cumplimiento de su antiguo juramento. Pero un ejército "radiante como el sol de medianoche" llegó a las puertas de Piramida desde el norte, y el **Starshyna** supo que, si cedía, la autonomía de siglos terminaría.
+
+La **Campana Fúnebre del Inmortal** narra la batalla contra la Cacería: un ejército de espectros con llantos fúnebres, descrito como una marea salvaje que no se veía en cien años. Los guerreros juraron enfrentarla, sabiendo que marchaban a un campo de batalla del que ninguno regresaría. Al final, solo quedó en pie el que portaba la espada oscura, con el cuerpo destrozado y la campana de advertencia sonando entre la sangre y el lodo negro.

@@ -1,0 +1,5 @@
+# ⛰️ Himno de las Cumbres
+
+**Una gran espada de obsidiana con una hoja incomparablemente afilada, pero que es tan ligera como una canción. Un artesano instaló en ella un dispositivo de flogisto desmontable que le permite reproducir vinilos.**
+
+Su historia está vinculada a la **Maestra de las Minas** y a la tribu de los **Vástagos del Eco (Nanatzcayan)** en Natlan. Cada año, antes de que florecieran las mechacenizas, la Maestra acudía sola a las tierras salvajes del **Cañón Tequemecan** para ofrecer flores a los amigos que no pudieron ver el alba. Su corazón, antaño frío como la obsidiana, se había erosionado con el tiempo. Un día, los representantes de los jefes tribales se dieron cuenta de que los ecos de Nanatzcayan ya habían llegado hasta ahí: las montañas, antes desiertas, repicaban con risas y gritos de alegría. La Maestra, ya no joven, rio y le cantó al joven de ojos escarlata la canción que él una vez le enseñó. La historia reflexiona sobre la fugacidad de la vida y la gloria, pero también sobre la permanencia de las canciones y los ecos que quedan en las montañas.

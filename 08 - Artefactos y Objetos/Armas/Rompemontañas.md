@@ -1,0 +1,5 @@
+# 🗡️ Rompemontañas
+
+**Una espada afilada que, según la leyenda, representa la firma de un contrato y fue usada para cortar la cima de una montaña.**
+
+En los tiempos ancestrales, cuando los dioses y espíritus vagaban por la tierra, la gente clamaba al Rey Geo por respuestas: ¿dónde estaban sus seres queridos?, ¿cuándo terminarían los tiempos terribles? Incluso los corazones más duros se agrietaban de dolor. Entonces, el Rey Geo obró un milagro: extrajo una larga espada de un **cor lapis dorado sin impurezas** y, de un tajo, cortó la cima de una montaña, estableciendo un contrato solemne con su pueblo. Prometió que los separados se reunirían, que los traidores serían castigados y que los injusticiados serían recompensados. La leyenda dice que quienes violen ese contrato atraerán la enemistad del Arconte, y que la cima de la montaña seccionada caerá sobre ellos. En las zonas rurales aún se dice que su auténtico dueño volverá a aparecer, y que esta espada relucirá como el oro para acabar con las injusticias del mundo.

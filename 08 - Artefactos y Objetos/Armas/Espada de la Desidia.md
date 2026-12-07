@@ -1,0 +1,5 @@
+# 🗡️ Espada de la Desidia
+
+**Una espada sin filo capaz de acabar con demonios y villanos. ¿Tendrá poderes divinos?**
+
+Hace mucho tiempo, en Liyue vivía un **dragón de piedra** cuyo cuerpo era como una cordillera. Dormía en la Montaña Nantianmen, camuflado entre las rocas; al despertar, cualquier pequeño movimiento suyo provocaba temblores de tierra. Para detener los sismos, **Rex Lapis** acudió a donde estaba el anciano dragón, y la paz duró mucho tiempo. Sin embargo, los dragones son incompatibles con los dioses y las personas. Tras ser reprimido en las profundidades de la tierra, el dragón temía la ira de los dioses, y los **Dragartos Geo** se unieron a la rebelión y se refugiaron en las profundidades de la montaña. Según la leyenda, el vencedor clavó esta espada junto al árbol gigantesco que contenía al viejo dragón. Como uno de los sellos, los demonios y espíritus malignos no podían tocarla; solo las personas de corazón puro podían acercarse a ella. Pero si la leyenda es cierta, ¿por qué se desconoce el paradero de esta espada?.

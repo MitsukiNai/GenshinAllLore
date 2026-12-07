@@ -1,0 +1,7 @@
+# 🏹 Reflexión Iridiscente
+
+**Un trofeo hecho con gemas de la Comunidad de la Feracidad y cristales de la Tribu Plumaflora. Se dice que perteneció a un luchador legendario.**
+
+La historia se sitúa antes de que la marea estancada remitiera, cuando las tribus de Natlan discutían por el poder mientras la catástrofe se cernía sobre ellas. Una joven que había estado en silencio detrás de **Wanjiru** irrumpió en la sala de deliberación, clavó su cuchilla ósea en la mesa y puso fin a la disputa sucesoria, haciendo que todas las tribus aceptaran respetar la antigua alianza.
+
+Esta joven era **Fietena**, alguien que nunca tuvo un Nombre Antiguo y a quien nadie esperaba que se convirtiera en heroína. Se puso la máscara de una heroína y cantó para reunir a las tribus. Junto a **Traoré**, el huérfano de las minas, excavó la roca para formar un río de lava que protegiera a la gente; junto a **Nzambe**, el sacerdote del valle, tendió una trampa con vientos huracanados. Sin embargo, cuando la catástrofe se detuvo, la marea estancada ya había contaminado sus huesos. En su última batalla, se quitó la máscara y se la entregó a **Taika**, el joven de la Tribu Plumaflora que la seguía: _"Después de la tormenta siempre sale el arcoíris, aunque esa falsa iridiscencia no es más que una ilusión creada por el vapor de agua. Tanto los héroes como aquellos que interpretan el papel de héroes deben retirarse tarde o temprano... deja que esta máscara sea testigo de tu camino"_.

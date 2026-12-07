@@ -1,0 +1,7 @@
+# 🏮 Lámpara Medulaoscura
+
+**Una lámpara portátil con un brillo tenue y tenebroso, envuelta en una aleación de color oscuro que recuerda a las articulaciones del cuerpo. Dicen que había una organización secreta que la consideraba su mayor tesoro.**
+
+Su historia es una reflexión sobre el poder y el orden, narrada a través de la metáfora de un edificio. Si el poder fuera un edificio alto e imponente, ¿cuántos ladrillos deberían soportar su peso? Los ladrillos en sí no constituyen un edificio; ¿quién decide cuáles cimentarán la base y cuáles coronarán la cima? Bajo una fachada de orden rígido yace una realidad: que el azar, y nada más que el azar, decide arbitrariamente el destino de cada ladrillo. Para que un edificio se desmorone, basta con que el ladrillo más importante se niegue a acatar el falso orden.
+
+El relato continúa con la historia del **Padrino**, un misterioso líder que reclutó a tres individuos excepcionales para su causa: un hada (hombre feérico) que usaba las emociones humanas como mapa; una joven que abría cerraduras con la solución más directa y contundente; y un cazador que veía el laberinto como un campo de caza. Los tres fueron derrotados por un ama de llaves vestida de negro y llevados ante el Padrino, quien les propuso unirse a su **"Frutiescuadrón del Orden"** para luchar contra la injusticia y devolver el equilibrio al mundo, donde los ricos se hacen cada vez más ricos y los pobres cada vez más pobres. El Padrino creía que "robar es el único modo de devolverle el equilibrio".

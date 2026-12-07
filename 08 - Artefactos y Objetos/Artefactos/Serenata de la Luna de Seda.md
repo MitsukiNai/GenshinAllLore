@@ -1,0 +1,9 @@
+# 🌙 Serenata de la Luna de Seda
+
+**Un set que narra la trágica historia de Aila, la primera Cantalunas de los Descendientes Lunaescarcha, y su hermana gemela, separadas por la promesa rota y el deber sagrado de su linaje.**
+
+El trasfondo se sitúa en el **Lejano Norte** (Hiperbórea), tras la "gran extinción". La **Maestra de la Luna Escarchada**, una agente celestial, se compadeció de los supervivientes y les otorgó una nueva vida: tejió hilos de luz plateada para guiarlos y sus lágrimas se convirtieron en lirios eternos. Por eso sus descendientes se llaman **Descendientes Lunaescarcha**.
+
+La historia principal es la de **dos hermanas gemelas** que nacieron como "productos defectuosos" de un linaje purificado durante milenios para engendrar a la "elegida" que reinaría sobre el paraíso. Crecieron juntas, compartiendo el poco calor que podían, y se prometieron que un día volarían juntas como los pájaros blancos de sus cuentos. Sin embargo, una de ellas rompió la promesa y partió sola hacia un destino oscuro, llevándose consigo la mitad del sueño y del dolor. La que se quedó, **Aila**, se convirtió en la primera **Cantalunas** y desde entonces soportó el doble del tormento.
+
+La pieza del reloj (Delirio de la Devota de la Escarcha) cuenta la historia de la **elegida original**, la mujer destinada a dar a luz a la "heredera sagrada". En una noche sin luna, conoció a un joven oficial del norte y, por amor, cortó su corona de cuernos y renunció a su destino. Fue capturada y, al ver al oficial moribundo a sus pies, **se quitó la vida**. La entonces Archisacerdotisa, **Lovia**, recurrió a una rama menor del linaje: las gemelas, que eran una "sombra pálida" de la elegida original. Al ver que la gloria del gran plan se le escapaba, Lovia concibió un plan terrible para purificar su sangre.

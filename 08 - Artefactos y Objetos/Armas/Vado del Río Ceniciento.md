@@ -1,0 +1,7 @@
+# 🗡️ Vado del Río Ceniciento
+
+**Una tubería abandonada muy práctica que en el pasado se usó como arma. Gozaba de una excelente reputación (o de una muy infame, dependiendo de a quién le preguntes).**
+
+La historia sigue a **Eduardo Baker**, un líder del **Río Ceniciento** (la ciudad subterránea de Fontaine) que comenzó su lucha por el poder enfrentándose a los cocodrilos armado solamente con una tubería de oro. Después, la utilizó para proteger a los comerciantes de las amenazas y chantajes de bandas de maleantes, contribuyó a la resolución de disputas entre compatriotas, y dedicó sus mejores deseos a los recién casados. Su lema era: _"Permitan que todo aquello que yace bajo el sol les pertenezca a ellos, y que el Río Ceniciento nos pertenezca a nosotros"_.
+
+Eduardo acabó siendo arrestado por oponerse a la purga del Río Ceniciento, justo cuando lo escoltaban de camino a su exilio en el desierto. Sus partidarios acudieron en su rescate, se unieron a una banda cerca de la Montaña Equinoccio, invadieron **Poisson**, y tomaron como rehenes a unos cuantos miembros de la Oficina Judicial. El incidente fue resuelto gracias a la intervención de los **Cazadores Fantasmales**. La historia incluye una descripción detallada de una fotografía tomada por el reportero **Karl Ingold** en Poisson justo antes de que la situación empeorase, en la que aparecen Eduardo con su tubería de oro, su hijo Jakob, René de Petrichor, la maga Parsifal, el alcalde Renault de Petrichor, y otros personajes del Río Ceniciento, todos mirando hacia el futuro.
